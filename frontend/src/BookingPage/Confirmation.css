@@ -1,0 +1,21 @@
+.card {
+  max-width: 900px;
+  margin: auto;
+  background: white;
+  padding: 40px;
+  border-radius: 14px;
+  text-align: center;
+}
+
+.card p {
+  margin: 20px 0 30px;
+  color: #4b5563;
+}
+
+.primary {
+  background: #4f6ef7;
+  color: white;
+  padding: 12px 28px;
+  border-radius: 999px;
+  border: none;
+}

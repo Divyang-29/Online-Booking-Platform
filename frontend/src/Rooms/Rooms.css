@@ -1,0 +1,79 @@
+.room-page {
+  margin-top: 120px;
+  padding: 0 80px;
+}
+
+.room-header {
+  background: #f8f9fc;
+  padding: 60px;
+  border-radius: 20px;
+  margin-bottom: 50px;
+}
+
+.room-header h1 {
+  font-size: 36px;
+  margin-bottom: 8px;
+}
+
+.room-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.toolbar-actions {
+  display: flex;
+  gap: 15px;
+}
+
+.toolbar-actions select,
+.toolbar-actions input {
+  padding: 10px 14px;
+  border-radius: 999px;
+  border: 1px solid #e5e7eb;
+}
+
+.filter-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.room-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.room-header {
+  background-image: linear-gradient(
+      rgba(0, 0, 0, 0.45),
+      rgba(0, 0, 0, 0.45)
+    ),
+    url("https://images.unsplash.com/photo-1566073771259-6a8506099945");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  padding: 120px 80px;
+  border-radius: 24px;
+  margin-bottom: 60px;
+
+  color: white;
+}
+
+.room-header h1 {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.room-header p {
+  font-size: 16px;
+  opacity: 0.9;
+}

@@ -1,0 +1,114 @@
+.newsletter {
+  padding: 100px 0;
+  background: #ffffff;
+}
+
+.newsletter-wrapper {
+  background: #253a5e;
+  border-radius: 26px;
+  padding: 70px;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  align-items: center;
+  gap: 60px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Decorative planes */
+.newsletter-wrapper::before,
+.newsletter-wrapper::after {
+  content: "";
+  position: absolute;
+  background: url("https://torado.envytheme.com/online-booking-2/default/assets/images/subscribes/subscribe-1.webp")
+    no-repeat center / contain;
+  opacity: 0.2;
+}
+
+.newsletter-wrapper::before {
+  width: 180px;
+  height: 180px;
+  top: 20px;
+  left: 20px;
+}
+
+.newsletter-wrapper::after {
+  width: 200px;
+  height: 200px;
+  bottom: 20px;
+  right: 40%;
+}
+
+/* Left */
+.newsletter-tag {
+  color: #7aa2ff;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.newsletter-content h2 {
+  color: #ffffff;
+  font-size: 42px;
+  margin: 15px 0 20px;
+}
+
+.newsletter-content p {
+  color: #cbd5e1;
+  max-width: 520px;
+  margin-bottom: 35px;
+  line-height: 1.7;
+}
+
+/* Form */
+.newsletter-form {
+  background: #ffffff;
+  padding: 6px;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  max-width: 520px;
+}
+
+.newsletter-form input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 14px 18px;
+  font-size: 15px;
+  border-radius: 50px;
+}
+
+.newsletter-form button {
+  background: #3b6cff;
+  border: none;
+  color: #ffffff;
+  padding: 12px 26px;
+  border-radius: 50px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  position: relative;
+  top: -10px;
+}
+
+/* Image */
+.newsletter-image img {
+  width: 100%;
+  border-radius: 22px;
+  object-fit: cover;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .newsletter-wrapper {
+    grid-template-columns: 1fr;
+    padding: 50px;
+  }
+
+  .newsletter-content h2 {
+    font-size: 32px;
+  }
+}

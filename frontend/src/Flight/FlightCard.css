@@ -1,0 +1,139 @@
+/* ---------- CARD ---------- */
+
+.flight-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.flight-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* ---------- HEADER ---------- */
+
+.flight-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.airline-info h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.flight-number {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.refund-badge {
+  background: #e7f9ef;
+  color: #059669;
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-weight: 500;
+}
+
+/* ---------- ROUTE ---------- */
+
+.flight-route {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 22px 0;
+}
+
+.route-block {
+  text-align: left;
+}
+
+.city {
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.time {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* ---------- MID ---------- */
+
+.flight-mid {
+  text-align: center;
+  position: relative;
+  flex: 1;
+}
+
+.stops {
+  font-size: 13px;
+  font-weight: 500;
+  color: #374151;
+}
+
+.duration {
+  display: block;
+  font-size: 12px;
+  color: #6b7280;
+  margin-bottom: 6px;
+}
+
+.route-line {
+  height: 2px;
+  background: linear-gradient(to right, #2563eb, #60a5fa);
+  border-radius: 2px;
+  margin: 0 20px;
+}
+
+/* ---------- FOOTER ---------- */
+
+.flight-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #f1f5f9;
+  padding-top: 14px;
+}
+
+.price-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.price {
+  font-size: 22px;
+  font-weight: 700;
+  color: #2563eb;
+}
+
+.per-person {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+/* ---------- BUTTON ---------- */
+
+.book-btn {
+  background: linear-gradient(135deg, #2563eb, #3b82f6);
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+  width: 50%;
+}
+
+.book-btn:hover {
+  background: linear-gradient(135deg, #1d4ed8, #2563eb);
+  transform: scale(1.03);
+}

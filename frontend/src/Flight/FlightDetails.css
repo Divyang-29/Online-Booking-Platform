@@ -1,0 +1,93 @@
+.flight-details-page {
+  max-width: 1200px;
+  margin: 120px auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  gap: 30px;
+}
+
+/* LEFT */
+.flight-main h1 {
+  font-size: 28px;
+  margin-bottom: 6px;
+}
+
+.route {
+  color: #6b7280;
+  margin-bottom: 20px;
+}
+
+.flight-hero img {
+  width: 100%;
+  border-radius: 16px;
+  margin-bottom: 25px;
+}
+
+/* TRIP CARD */
+.trip-card {
+  background: #f9fafb;
+  padding: 20px;
+  border-radius: 14px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  align-items: center;
+}
+
+.trip-block span {
+  display: block;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.trip-middle {
+  text-align: center;
+  font-size: 14px;
+}
+
+.trip-price {
+  text-align: right;
+}
+
+.trip-price button {
+  margin-top: 10px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* SIDEBAR */
+.flight-sidebar {
+  background: #f9fafb;
+  padding: 20px;
+  border-radius: 16px;
+}
+
+.flight-sidebar input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 999px;
+  border: 1px solid #ddd;
+  margin-bottom: 20px;
+}
+
+.filter-group p {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.filter-group label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+/* LOADING */
+.loading {
+  margin-top: 150px;
+  text-align: center;
+  font-size: 20px;
+}

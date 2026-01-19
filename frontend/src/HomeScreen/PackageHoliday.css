@@ -1,0 +1,160 @@
+.package {
+  padding: 100px 0;
+  text-align: center;
+}
+
+.section-tag {
+  color: #3b6cff;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.package h2 {
+  font-size: 42px;
+  margin: 15px 0;
+}
+
+.section-desc {
+  max-width: 600px;
+  margin: 0 auto 60px;
+  color: #64748b;
+}
+
+/* Grid */
+.package-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+/* Card */
+.package-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.package-card img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+}
+
+/* Default content */
+.package-basic {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  right: 20px;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 14px;
+  transition: opacity 0.4s ease;
+}
+
+.package-basic h4 {
+  font-size: 18px;
+}
+
+.package-basic p {
+  font-size: 14px;
+  color: #64748b;
+}
+
+/* Hover content */
+.package-hover {
+  position: absolute;
+  inset: 0;
+  background: rgba(255,255,255,0.95);
+  padding: 30px;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.4s ease;
+  text-align: left;
+}
+
+.package-card:hover .package-hover {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.package-card:hover .package-basic {
+  opacity: 0;
+}
+
+/* Hover inner */
+.hover-top {
+  display: flex;
+  gap: 15px;
+  font-size: 14px;
+  color: #64748b;
+  margin-bottom: 10px;
+}
+
+.location {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 12px;
+  color: #64748b;
+}
+
+.package-hover h4 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.package-hover p {
+  font-size: 14px;
+  color: #64748b;
+}
+
+/* Footer */
+.hover-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.price {
+  font-size: 18px;
+  font-weight: 700;
+  color: #3b6cff;
+}
+
+.price small {
+  font-size: 14px;
+  color: #64748b;
+}
+
+.hover-footer button {
+  background: #3b6cff;
+  color: #fff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+/* Arrow */
+.arrow-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: #3b6cff;
+  color: #fff;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .package-grid {
+    grid-template-columns: 1fr;
+  }
+}

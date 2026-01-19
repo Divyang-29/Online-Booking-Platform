@@ -1,0 +1,137 @@
+.articles {
+  padding: 100px 0;
+  background: #ffffff;
+}
+
+/* Header */
+.articles-header {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 60px;
+  align-items: center;
+  margin-bottom: 70px;
+}
+
+.section-tag {
+  color: #3b6cff;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.articles-header h2 {
+  font-size: 42px;
+  margin-top: 15px;
+  color: #0f172a;
+}
+
+.header-desc {
+  color: #64748b;
+  line-height: 1.7;
+}
+
+/* Grid */
+.articles-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+/* Card */
+.article-card {
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 25px 60px rgba(15, 23, 42, 0.08);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.article-card:hover {
+  transform: translateY(-8px);
+}
+
+/* Image */
+.article-image {
+  position: relative;
+}
+
+.article-image img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+/* Date Badge */
+.date-badge {
+  position: absolute;
+  bottom: -20px;
+  left: 20px;
+  background: #3b6cff;
+  color: #ffffff;
+  padding: 10px 14px;
+  border-radius: 12px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.date-badge small {
+  font-size: 12px;
+  font-weight: 400;
+}
+
+/* Content */
+.article-content {
+  padding: 40px 24px 30px;
+}
+
+.article-meta {
+  display: flex;
+  gap: 20px;
+  font-size: 14px;
+  color: #64748b;
+  margin-bottom: 12px;
+}
+
+.article-content h4 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #0f172a;
+}
+
+.article-content p {
+  font-size: 15px;
+  color: #64748b;
+  margin-bottom: 20px;
+}
+
+/* Button */
+.read-more {
+  background: transparent;
+  border: 1.5px solid #e2e8f0;
+  color: #3b6cff;
+  padding: 10px 22px;
+  border-radius: 30px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.read-more:hover {
+  background: #3b6cff;
+  color: #ffffff;
+  border-color: #3b6cff;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .articles-header {
+    grid-template-columns: 1fr;
+  }
+
+  .articles-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .articles-header h2 {
+    font-size: 32px;
+  }
+}

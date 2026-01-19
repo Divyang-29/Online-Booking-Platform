@@ -1,0 +1,71 @@
+.testimonial-banner {
+  height: 260px;
+  background: url("https://images.unsplash.com/photo-1502920917128-1aa500764ce7")
+    center / cover no-repeat;
+  display: flex;
+  align-items: center;
+  padding-left: 100px;
+}
+
+.banner-box {
+  background: rgba(255,255,255,0.85);
+  padding: 35px 55px;
+  border-radius: 12px;
+}
+
+.testimonial-wrapper {
+  padding: 80px 100px;
+  text-align: center;
+}
+
+.small-title {
+  color: #4f6df5;
+  font-size: 14px;
+}
+
+.testimonial-wrapper h2 {
+  margin: 10px 0;
+}
+
+.desc {
+  max-width: 600px;
+  margin: 0 auto 50px;
+  color: #666;
+}
+
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.testimonial-card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  text-align: left;
+}
+
+.message {
+  font-style: italic;
+  margin-bottom: 20px;
+}
+
+.stars {
+  color: #f5a623;
+  margin-bottom: 10px;
+}
+
+.testimonial-card h4 {
+  margin-bottom: 4px;
+}
+
+.load-more {
+  margin-top: 50px;
+  padding: 12px 35px;
+  border-radius: 30px;
+  border: none;
+  background: #4f6df5;
+  color: #fff;
+}

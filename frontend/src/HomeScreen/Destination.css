@@ -1,0 +1,119 @@
+.destination {
+  padding: 100px 0;
+  background: #ffffff;
+  text-align: center;
+}
+
+.section-tag {
+  color: #3b6cff;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.destination h2 {
+  font-size: 42px;
+  margin: 15px 0;
+  color: #0f172a;
+}
+
+.section-desc {
+  max-width: 600px;
+  margin: 0 auto 60px;
+  color: #64748b;
+  line-height: 1.7;
+}
+
+/* Grid */
+.destination-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+/* Card */
+.destination-card {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.destination-card img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+/* Hover Zoom */
+.destination-card:hover img {
+  transform: scale(1.08);
+}
+
+/* Hover Info Box */
+.destination-info {
+  position: absolute;
+  bottom: -160px;
+  left: 20px;
+  right: 20px;
+  background: #ffffff;
+  padding: 20px 22px;
+  border-radius: 14px;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.2);
+  transition: all 0.4s ease;
+  text-align: left;
+}
+
+/* Show on Hover */
+.destination-card:hover .destination-info {
+  bottom: 20px;
+}
+
+/* Info Content */
+.info-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.info-header h4 {
+  font-size: 20px;
+  color: #0f172a;
+}
+
+.price {
+  color: #3b6cff;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.price small {
+  font-weight: 500;
+  font-size: 14px;
+  color: #64748b;
+}
+
+.info-footer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+  color: #64748b;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .destination-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .destination-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .destination h2 {
+    font-size: 32px;
+  }
+}

@@ -1,0 +1,128 @@
+.flight-deals {
+  padding: 100px 0;
+  background: #ffffff;
+  text-align: center;
+}
+
+.section-tag {
+  color: #3b6cff;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.flight-deals h2 {
+  font-size: 42px;
+  margin: 15px 0;
+  color: #0f172a;
+}
+
+.section-desc {
+  max-width: 650px;
+  margin: 0 auto 70px;
+  color: #64748b;
+}
+
+/* Grid */
+.deals-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+}
+
+/* Card */
+.deal-card {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.deal-card img {
+  width: 240px;
+  height: 200px;
+  border-radius: 18px;
+  object-fit: cover;
+}
+
+/* Content */
+.deal-content {
+  text-align: left;
+}
+
+.rating {
+  color: #fbbf24;
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.deal-content h4 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.deal-content p {
+  font-size: 15px;
+  color: #64748b;
+  margin-bottom: 12px;
+}
+
+.time {
+  display: block;
+  color: #1e293b;
+  font-size: 14px;
+  margin-bottom: 18px;
+}
+
+/* Footer */
+.deal-footer {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.price {
+  font-size: 18px;
+  font-weight: 700;
+  color: #3b6cff;
+}
+
+.price small {
+  font-weight: 500;
+  font-size: 14px;
+  color: #64748b;
+}
+
+.book-btn {
+  background: transparent;
+  border: 1.5px solid #3b6cff;
+  color: #3b6cff;
+  padding: 8px 20px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.book-btn:hover {
+  background: #3b6cff;
+  color: #ffffff;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .deals-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .deal-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .deal-content {
+    text-align: center;
+  }
+
+  .deal-footer {
+    justify-content: center;
+  }
+}

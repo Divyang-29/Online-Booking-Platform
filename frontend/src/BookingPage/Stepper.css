@@ -1,0 +1,52 @@
+.stepper {
+  max-width: 900px;
+  margin: 40px auto 50px;
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+}
+
+.stepper::before {
+  content: "";
+  position: absolute;
+  top: 18px;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: #e3e8f6;
+}
+
+.step {
+  flex: 1;
+  text-align: center;
+  position: relative;
+}
+
+.circle {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #e3e8f6;
+  color: #6b7280;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 8px;
+}
+
+.circle.active {
+  background: #4f6ef7;
+  color: white;
+  box-shadow: 0 0 0 6px rgba(79,110,247,0.2);
+}
+
+.step span {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.circle.active + span {
+  font-weight: 600;
+  color: #1f2937;
+}
